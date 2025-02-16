@@ -53,4 +53,4 @@ Wireframe Mockups:
 
 Progression Mockups:
 
-![progressionMockup](https://github.com/user-attachments/assets/65404bb5-301f-47f6-8503-b04795a0a832)
+![progression](https://github.com/user-attachments/assets/e4366f25-ec0b-4a25-b440-9c568bd276c2)
