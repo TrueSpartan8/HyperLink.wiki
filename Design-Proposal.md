@@ -17,6 +17,11 @@ Kids, teenagers, and young adults nowadays often feel bored in their daily lives
 * Create a music app where users can stream music from the cloud and also download music using MP3 files (obtained legally, of course).
 * Create a video game with many different endings and routes, encouraging exploration and 100% completion. This will allow for replayability ensuring the user remains entertained long after they complete their first run of the game.
 * Create a puzzle game with a similar addicting quality to Minesweeper and Tetris, where the puzzle aspect is extremely easy to understand but hard to master.
+* Create an app that scrapes the web for nearby board game shops for people hoping to set up tabletop roleplaying games like Dungeons & Dragons. The app directs the user to nearby shops depending on what they need like different pieces, miniatures, books, etc.
+* Create a rudimentary social media app that encourages people to talk to each other on the app itself. It will have its own messaging system and may also include little games like sudoku or tic tac toe that two people may play whilst chatting, similar to iMessage games.
+* Create a pixel art coloring app that allows users to draw with any color they want and create their own brushes that control size, texture, opacity, flow, etc. The user can then export their drawing into different file formats like .jpg, .png, etc.
+* Create a piano-learning app similar to Simply Piano that helps a user learn the basics of playing the piano where they can play along with their favorite songs on a virtual keyboard.
+* Create a web game where people draw pictures based on prompts with multiple different game modes. The players can vote for a prompt to draw and after a set duration of time, they can vote for which drawing was the best.
 
 ## Our Proposed Solution:
 
